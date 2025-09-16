@@ -3,6 +3,7 @@
 Pipeline completa: conversione annotazioni Supervisely → YOLOv8-seg, training, valutazione, predizione e tracking multi-oggetto (ByteTrack) con produzione di video annotato e file per frame (bbox/maschere + ID).
 
 ## GPU
+```
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 550.54.15              Driver Version: 550.54.15      CUDA Version: 12.4     |
 |-----------------------------------------+------------------------+----------------------+
@@ -23,6 +24,7 @@ Pipeline completa: conversione annotazioni Supervisely → YOLOv8-seg, training,
 |  No running processes found                                                             |
 +-----------------------------------------------------------------------------------------+
 cuda_available: True num_gpus: 1
+```
 
 ## Caratteristiche 
 
